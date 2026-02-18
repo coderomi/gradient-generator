@@ -1,16 +1,38 @@
-# React + Vite
+🎨 Gradient & Tailwind Color Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React + Tailwind CSS web application to generate gradients and explore Tailwind color palettes. Users can copy CSS instantly and save favorite gradients locally in the browser.
 
-Currently, two official plugins are available:
+✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Generate Linear and Radial gradients
 
-## React Compiler
+Copy gradient CSS
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+Save favorite gradients (LocalStorage)
 
-## Expanding the ESLint configuration
+Tailwind color palette
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Click to copy HEX color codes
+
+Responsive UI with Tailwind CSS
+
+🛠️ Tech Stack
+
+React.js
+
+Tailwind CSS
+
+JavaScript (ES6)
+
+React Toastify
+
+LocalStorage API
+
+🚀 Run Project
+npm install
+npm run dev
+
+👨‍💻 Author
+
+Omkar Sontakke
+Computer Engineering | Full Stack Developer
